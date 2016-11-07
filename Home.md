@@ -1,1 +1,1 @@
-Welcome to the 3Cs-project wiki!
+Welcome to the CERA wiki!
